@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "WebSearch",
+      "WebFetch(domain:attack.mitre.org)",
+      "WebFetch(domain:d3fend.mitre.org)",
+      "Bash(uv run python:*)"
+    ]
+  }
+}

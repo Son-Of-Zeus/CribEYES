@@ -1,0 +1,30 @@
+[project]
+name = "barclays-hack"
+version = "0.1.0"
+description = "Autonomous AI Agent for Cyber Security Incident Response"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "numpy",
+    "numba>=0.60",
+    "pyod",
+    "scikit-learn",
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "litellm",
+    "langgraph",
+    "langchain-core",
+    "langchain-community",
+    "sse-starlette",
+    "tsfresh",
+    "sqlalchemy",
+    "aiosqlite",
+    "httpx",
+    "pyyaml",
+    "python-dotenv",
+    "networkx",
+    "mitre-mcp",
+    "greenlet>=3.3.1",
+]
